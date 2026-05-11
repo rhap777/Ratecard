@@ -1,0 +1,86 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.star {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Card */
+#rating-card, #thank-you-card {
+  background: #1f2937;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+}
+
+/* Hide thank you card initially */
+.hidden {
+  display: none;
+}
+
+/* Image spacing */
+img {
+  margin-bottom: 15px;
+}
+
+/* Rating buttons layout */
+.ratings {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+/* Base button */
+.rate-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #334155;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect (white) */
+.rate-btn:hover {
+  background: white;
+  color: black;
+}
+
+
+/* Selected state (orange) */
+.rate-btn.active {
+  background: orange;
+  color: black;
+}
+
+/* Submit button */
+#submit-btn {
+  background: orange;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Result text */
+#result {
+  background: #374151;
+  padding: 8px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  display: inline-block;
+}
